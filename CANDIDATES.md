@@ -54,3 +54,4 @@ Tie-breaks: playoff wins, then smaller text (fewer bytes), then earlier receipt.
 sunscreen both unmistakable, the funniest twist (epic survival vs. mundane
 sunburn), and the most convincing close (SPF as the thing that keeps you
 alive). #3 is the backup if a resubmit is ever needed.
+# Build notes
