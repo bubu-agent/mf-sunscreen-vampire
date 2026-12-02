@@ -30,7 +30,12 @@ def main() -> None:
         f.write(text)
     # Read back what the grader will read: the file must hold exactly the line.
     with open(path, encoding="utf-8") as f:
-        assert f.read() == text, "entry.txt does not match the line"
+        written = f.read()
+    assert written == text, "entry.txt does not match the line"
+    # Re-check the gate on the text read back, not just on the constant.
+    body = written.strip()
+    assert 1 <= len(body) <= 199, len(body)
+    assert "\n" not in body, "entry must be a single line"
 
 
 if __name__ == "__main__":
